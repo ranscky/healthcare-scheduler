@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 font-sans">
+    <!-- Navigation Bar -->
+    <nav class="bg-blue-600 text-white p-4">
+        <ul class="flex space-x-6 justify-center">
+            <li><a href="#welcome" class="hover:underline">Welcome</a></li>
+            <li><a href="#appointment-form" class="hover:underline">Book Appointment</a></li>
+            <li><a href="#provider-dashboard" class="hover:underline">Provider Dashboard</a></li>
+        </ul>
+    </nav>
+
+    <!-- Welcome Page -->
+    <section id="welcome" class="min-h-screen flex items-center justify-center bg-gradient-to-r from-blue-400 to-blue-600 text-white">
+        <div class="text-center">
+            <h1 class="text-4xl font-bold mb-4">Welcome to Healthcare App</h1>
+            <p class="text-lg mb-6">Book appointments and manage your healthcare needs with ease.</p>
+            <a href="#appointment-form" class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-200">Book Now</a>
+        </div>
+    </section>
+
+    <!-- Patient Appointment Form -->
+    <section id="appointment-form" class="min-h-screen flex items-center justify-center bg-gray-100">
+        <div class="bg-white p-8 rounded-lg shadow-lg w-full max-w-md">
+            <h2 class="text-2xl font-bold mb-6 text-center">Book an Appointment</h2>
+            <form id="appointmentForm">
+                <div class="mb-4">
+                    <label for="name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                    <input type="text" id="name" name="name" class="mt-1 p-2 w-full border rounded-lg" required>
+                </div>
+                <div class="mb-4">
+                    <label for="date" class="block text-sm font-medium text-gray-700">Date</label>
+                    <input type="date" id="date" name="date" class="mt-1 p-2 w-full border rounded-lg" required>
+                </div>
+                <div class="mb-4">
+                    <label for="time" class="block text-sm font-medium text-gray-700">Time</label>
+                    <input type="time" id="time" name="time" class="mt-1 p-2 w-full border rounded-lg" required>
+                </div>
+                <div class="mb-4">
+                    <label for="specialty" class="block text-sm font-medium text-gray-700">Specialty</label>
+                    <select id="specialty" name="specialty" class="mt-1 p-2 w-full border rounded-lg" required>
+                        <option value="" disabled selected>Select a specialty</option>
+                        <option value="General Medicine">General Medicine</option>
+                        <option value="Pediatrics">Pediatrics</option>
+                        <option value="Cardiology">Cardiology</option>
+                        <option value="Dermatology">Dermatology</option>
+                    </select>
+                </div>
+                <button type="submit" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Provider Dashboard -->
+    <section id="provider-dashboard" class="min-h-screen flex items-center justify-center bg-gray-100">
+        <div class="bg-white p-8 rounded-lg shadow-lg w-full max-w-2xl">
+            <h2 class="text-2xl font-bold mb-6 text-center">Provider Dashboard</h2>
+            <div id="appointmentsList">
+                <h3 class="text-lg font-semibold mb-4">Upcoming Appointments</h3>
+                <ul class="space-y-4">
+                    <li class="p-4 border rounded-lg">
+                        <p><strong>Name:</strong> John Doe</p>
+                        <p><strong>Date:</strong> 2025-08-10</p>
+                        <p><strong>Time:</strong> 10:00 AM</p>
+                        <p><strong>Specialty:</strong> General Medicine</p>
+                    </li>
+                    <li class="p-4 border rounded-lg">
+                        <p><strong>Name:</strong> Jane Smith</p>
+                        <p><strong>Date:</strong> 2025-08-11</p>
+                        <p><strong>Time:</strong> 2:00 PM</p>
+                        <p><strong>Specialty:</strong> Cardiology</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>

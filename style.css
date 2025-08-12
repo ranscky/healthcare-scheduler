@@ -1,0 +1,22 @@
+/* Custom styles for fine-tuning */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Smooth scrolling for anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom hover effects */
+button:hover {
+    transition: background-color 0.3s ease;
+}
+
+/* Form input focus styles */
+input:focus, select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.5);
+}
